@@ -1,9 +1,9 @@
 {
-  "image_url": "https://lighthub-2027.github.io/-knmi-watch/rain.png?v=1798242106",
-  "regenbalkjes": "00:42•••••••••••••••",
-  "Regen": "00:42•••••••••••••••",
+  "image_url": "https://lighthub-2027.github.io/-knmi-watch/rain.png?v=1798255292",
+  "regenbalkjes": "04:22•••••••••••••••",
+  "Regen": "04:22•••••••••••••••",
   "location": "Vlambloemlaan, Vleuterweide",
   "source": "KNMI radar_forecast/2.0",
-  "updated_at": "2026-12-25T23:41:46+00:00",
-  "updated_local": "26-12-2026 00:41 CET"
+  "updated_at": "2026-12-26T03:21:32+00:00",
+  "updated_local": "26-12-2026 04:21 CET"
 }
